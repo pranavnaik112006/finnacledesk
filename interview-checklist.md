@@ -36,10 +36,10 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
 1.
-2.
+2. My application verifies AI-generated answers using the handbook search results. The found_rule_ids() function ensures that only valid rule IDs are included and removes unsupported IDs like FIN-099. This helps prevent the AI from providing incorrect or made-up references.
 3.
 4. In my project, I implemented retry handling in gemini_client.py using Tenacity. If the Gemini API fails, the application retries up to 3 times with an increasing wait using exponential backoff. If all attempts fail, it raises a GeminiAPIError, and the handler displays a friendly error message instead of crashing.
 5.
-6.
+6. My application uses vector similarity search and the top-k retrieval algorithm to find the most relevant handbook passages. It converts questions and documents into vectors and compares their similarity. This helps retrieve the closest matching information efficiently, even when exact keywords are different.
 7.My application tracks the actual prompt tokens, response tokens, total tokens, and response time for every Gemini API call. These details are returned from Gemini's `usage_metadata` and are traced through LangSmith to calculate the API cost. My first test response used **[PROMPT TOKENS] prompt tokens, [RESPONSE TOKENS] response tokens, and took [SECONDS] seconds**.
 8.

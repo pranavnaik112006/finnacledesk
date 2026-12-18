@@ -38,8 +38,8 @@ For each question, write two or three sentences in your own words, with one real
 1.
 2.
 3.
-4.
+4. In my project, I implemented retry handling in gemini_client.py using Tenacity. If the Gemini API fails, the application retries up to 3 times with an increasing wait using exponential backoff. If all attempts fail, it raises a GeminiAPIError, and the handler displays a friendly error message instead of crashing.
 5.
 6.
-7.
+7.My application tracks the actual prompt tokens, response tokens, total tokens, and response time for every Gemini API call. These details are returned from Gemini's `usage_metadata` and are traced through LangSmith to calculate the API cost. My first test response used **[PROMPT TOKENS] prompt tokens, [RESPONSE TOKENS] response tokens, and took [SECONDS] seconds**.
 8.

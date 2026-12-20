@@ -1,95 +1,47 @@
-# ==========================================
-# Environment variables and secrets
-# ==========================================
+# Environment and secrets
 .env
-.env.*
-!.env.example
-*.pem
-*.key
-credentials.json
-service-account*.json
 
-# ==========================================
 # Conversation history
-# ==========================================
 .ask_history.json
 
-# ==========================================
 # Logs
-# ==========================================
 *.log
-logs/
 
-# ==========================================
-# Python cache and compiled files
-# ==========================================
+# Python cache
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.coverage
-htmlcov/
 
-# ==========================================
 # Virtual environments
-# ==========================================
 .venv/
 venv/
 ENV/
 env/
 
-# ==========================================
 # UV cache
-# ==========================================
-.uv-cache/
 .uv/
 
-# ==========================================
 # ChromaDB index (Module 2)
-# ==========================================
 chroma_data/
 chroma.sqlite3
 *.parquet
 
-# ==========================================
-# IDE and editors
-# ==========================================
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
 
-# ==========================================
-# Operating system files
-# ==========================================
+# OS
 .DS_Store
 Thumbs.db
-desktop.ini
 
-# ==========================================
 # Claims database (Module 4)
-# ==========================================
 data/claims.db
 data/claims.db-journal
-data/claims.db-wal
-data/claims.db-shm
 
-# ==========================================
-# Build and distribution files
-# ==========================================
-build/
-dist/
-*.egg-info/
-.eggs/
-
-# ==========================================
-# Temporary files
-# ==========================================
-*.tmp
-*.temp
-*.bak
+# Signing key for approval links (Module 5); the desk creates it
+data/approval.key
